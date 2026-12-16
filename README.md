@@ -32,6 +32,7 @@
   - **UVR-MDXNET KARA 2**：卡拉 OK，伴奏保留和声，只移除主唱
   - **UVR-MDX-NET Voc FT**：强去人声，适合制作纯伴奏
 - 支持 WebGPU 与 WASM CPU 计算，并可在设置中选择 GPU 偏好
+- 界面支持中文 / English，可在右上角切换，语言选择会自动保存
 - 支持导入 MP3、WAV、M4A/AAC、FLAC、OGG/Opus、MP4、MOV、WEBM 等含音轨文件
 - 大于 512 MB 的音频或视频会使用流式读取，仅提取音轨，不一次性把整个文件载入内存
 - 导入后可下载原始 WAV 音轨，以及分离后的人声与伴奏 WAV
