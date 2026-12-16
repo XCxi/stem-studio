@@ -4,6 +4,8 @@
 
 > 本地、离线的人声与伴奏分离工具：导入视频或音频，导出标准 WAV 音轨，再用内置 AI 分离人声和伴奏。音频不会上传，全程在本机处理。
 
+**在线下载页：** <https://xcxi.github.io/stem-studio/>
+
 ## 下载
 
 | 版本 | 文件 | 说明 |
@@ -63,6 +65,14 @@
 - PFFFT（BSD-like）
 
 页面定制部分与 Windows 启动器 © 2026 云汐予；第三方组件版权归各自作者，并遵循各自的许可。
+
+## 应用图标
+
+应用图标用于 Windows exe、网页 favicon 和下载页：
+
+- [1024×1024 PNG](assets/icon-1024.png)
+- [512×512 PNG](assets/icon.png)
+- [Windows ICO](assets/icon.ico)
 
 ---
 
